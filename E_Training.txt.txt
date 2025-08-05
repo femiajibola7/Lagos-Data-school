@@ -1,0 +1,4 @@
+Cloud-based E-Learning Platform
+Next is developing an online learning management system (LMS) that leverages cloud resources for hosting 
+course content, managing user data, and enabling collaborative learning.
+You can work on incorporating features such as video lectures, quizzes, progress tracking, and discussion forums.
